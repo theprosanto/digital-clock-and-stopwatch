@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stopwatch And Digital Clock</title>
+    <link rel="stylesheet" href="src/output.css">
+</head>
+<body>
+    <div class="container text-center">
+        <h1 class="text-5xl font-bold py-3">Digital Clock</h1>
+        <span class="text-4xl font-bold" id="digitalclock"></span>
+    </div>
+
+    <div class="container text-center mt-10">
+        <h1 class="text-6xl font-bold py-3">Stopwatch</h1>
+        <div class="text-6xl py-5">
+            <span id="hour">00</span> 
+            <span>HR :</span> 
+            <span id="minute">00</span> 
+            <span>MIN :</span> 
+            <span id="second">00</span> 
+            <span>SEC</span>
+            <div class="py-5 text-9xl">
+                <span id="millisecond">00</span>
+            </div> 
+        </div>
+        <div class="text-4xl text-yellow-100">
+            <button class="bg-blue-400 p-3 px-5" id="start">Start</button>
+            <button class="bg-red-500 p-3 px-5 mx-5" id="stop">Stop</button>
+            <button class="bg-green-500 p-3 px-5" id="reset">Reset</button>
+        </div>
+    </div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
